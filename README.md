@@ -2,7 +2,7 @@
 
 Local educational assistant for OpAmp design and troubleshooting. It uses Ollama for chat and embeddings, ChromaDB for local vector search, PyMuPDF for PDF extraction, and Streamlit for the interface.
 
-## What changed for the final project
+## Updates
 
 - PDF text is chunked near paragraph/sentence boundaries with overlap and page/category metadata.
 - Chroma access is lazy, so the app can open before a collection is built.
