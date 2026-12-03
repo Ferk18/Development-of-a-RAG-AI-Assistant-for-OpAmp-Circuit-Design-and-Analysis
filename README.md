@@ -4,6 +4,8 @@ Local educational assistant for OpAmp design and troubleshooting. It uses Ollama
 
 <img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/fd7dfd0a-6102-40f1-b739-9cc498faddaa" />
 
+<img width="1575" height="727" alt="image" src="https://github.com/user-attachments/assets/483f7a3d-e07d-4da6-89bb-0aea6c62d85b" />
+
 ## Updates
 
 - PDF text is chunked near paragraph/sentence boundaries with overlap and page/category metadata.
